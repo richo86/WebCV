@@ -1,4 +1,7 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+
 /* General Style */
 
 :root {
@@ -11,12 +14,12 @@
 }
 
 body {
-    font-size: 1rem;
+    font-size: 1.3rem;
     font-weight: 400;
     line-height: 1.6;
     letter-spacing: 0.5px;
     min-height: 100vh;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Lato', sans-serif;
     color: var(--text-dark);
 }
 
@@ -555,7 +558,7 @@ tr > td:nth-child(2) {
 /* About */
 
 .about {
-	background: #F9F9F9;
+	background: #f1f1f1;
 }
 
 .about-me-text {
@@ -758,7 +761,7 @@ tr > td:nth-child(2) {
 /* Services */
 
 .services-section {
-  background-color: #F9F9F9;
+  background-color: #f1f1f1;
 }
 
 .services-section hr {
@@ -1234,6 +1237,10 @@ tr > td:nth-child(2) {
 
 
 /* Useful Classes */
+
+.white-bg {
+    background-color: #ffffff !important;
+}
 
 
 /* Spacing ( with Margin and Padding ) */
